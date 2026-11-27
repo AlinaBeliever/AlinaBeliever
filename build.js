@@ -51,7 +51,7 @@ function replaceCssBlockMarker(str, name, newInnerCss) {
 function setTextById(str, id, text) {
   const re = new RegExp('(<[^>]+id="' + id + '"[^>]*>)([^<]*)(<)');
   if (!re.test(str)) throw new Error('Element id not found: ' + id);
-  return str.replace(re, '$1' + text + '$3');
+  return str.replace(re, (m, open, old, close) => open + escapeHtml(text) + close);
 }
 
 // Replace an attribute's value on the element whose opening tag contains id="ID"
@@ -75,8 +75,10 @@ function escapeHtml(s) {
 // ---------- 1. Prices ----------
 
 const PRICE_META = [
-  { id: 'standard', kind: 'plan', ampSpanId: 'price-standard-amount', nameSpanId: 'tl-pr-std', descSpanId: 'tl-pr-std-note', cbId: 'plan-cb-standard', btnId: 'btn-order-standard', tKeyName: 'pr_std', tKeyDesc: 'pr_std_note', formPlanIndex: 1 },
-  { id: 'pro', kind: 'plan', ampSpanId: 'price-pro-amount', nameSpanId: 'tl-pr-pro', descSpanId: 'tl-pr-pro-note', cbId: 'plan-cb-pro', btnId: 'btn-order-pro', tKeyName: 'pr_pro', tKeyDesc: 'pr_pro_note', formPlanIndex: 2 },
+  { id: 'landing', kind: 'plan', ampSpanId: 'price-landing-amount', nameSpanId: 'tl-pr-landing', descSpanId: 'tl-pr-landing-note', cbId: 'plan-cb-landing', btnId: 'btn-order-landing', tKeyName: 'pr_landing', tKeyDesc: 'pr_landing_note', formPlanIndex: 1 },
+  { id: 'landing_admin', kind: 'plan', ampSpanId: 'price-landing-admin-amount', nameSpanId: 'tl-pr-landing-admin', descSpanId: 'tl-pr-landing-admin-note', cbId: 'plan-cb-landing-admin', btnId: 'btn-order-landing-admin', tKeyName: 'pr_landing_admin', tKeyDesc: 'pr_landing_admin_note', formPlanIndex: 2 },
+  { id: 'multi', kind: 'plan', ampSpanId: 'price-multi-amount', nameSpanId: 'tl-pr-multi', descSpanId: 'tl-pr-multi-note', cbId: 'plan-cb-multi', btnId: 'btn-order-multi', tKeyName: 'pr_multi', tKeyDesc: 'pr_multi_note', formPlanIndex: 8 },
+  { id: 'multi_admin', kind: 'plan', ampSpanId: 'price-multi-admin-amount', nameSpanId: 'tl-pr-multi-admin', descSpanId: 'tl-pr-multi-admin-note', cbId: 'plan-cb-multi-admin', btnId: 'btn-order-multi-admin', tKeyName: 'pr_multi_admin', tKeyDesc: 'pr_multi_admin_note', formPlanIndex: 9 },
   { id: 'seo', kind: 'addon', ampSpanId: 'price-seo-amount', nameSpanId: 'tl-sup1-t', descSpanId: null, cbId: 'plan-cb-seo', btnId: 'btn-addon-seo', tKeyName: 'sup1_t', tKeyDesc: null, formPlanIndex: 3 },
   { id: 'speed', kind: 'addon', ampSpanId: 'price-speed-amount', nameSpanId: 'tl-sup2-t', descSpanId: null, cbId: 'plan-cb-speed', btnId: 'btn-addon-speed', tKeyName: 'sup2_t', tKeyDesc: null, formPlanIndex: 4 },
   { id: 'support', kind: 'addon', ampSpanId: 'price-support-amount', nameSpanId: 'tl-sup3-t', descSpanId: null, cbId: 'plan-cb-support', btnId: 'btn-addon-support', tKeyName: 'sup3_t', tKeyDesc: null, formPlanIndex: 5 },
@@ -93,10 +95,19 @@ function composeLabel(meta, item, lang) {
   return name + ' — ' + price + '€';
 }
 
-// 1a. meta description + og:description ("Тарифи від 100€") and Schema.org offers
-html = html.replace(/Тарифи від \d+€/g, 'Тарифи від ' + prices.standard.price + '€');
-html = replaceHtmlMarker(html, 'SCHEMA_PRICE_STANDARD', prices.standard.price);
-html = replaceHtmlMarker(html, 'SCHEMA_PRICE_PRO', prices.pro.price);
+// 1a. "from" price (meta description, og:description, hero) and Schema.org offers
+const PLANS = PRICE_META.filter(m => m.kind === 'plan');
+const planPrices = PLANS.map(m => prices[m.id].price);
+const minPrice = Math.min(...planPrices);
+html = html.replace(/Тарифи від \d+€/g, 'Тарифи від ' + minPrice + '€');
+html = html.replace(/Prices from €\d+/g, 'Prices from €' + minPrice);
+html = html.replace(/("priceRange": ")[^"]*(")/, '$1€' + minPrice + '–€' + Math.max(...planPrices) + '$2');
+html = setTextById(html, 'tl-hero-price-amount', minPrice + ' €');
+html = html.replace(/(hero_price_amount:\s*')\d+ €'/, '$1' + minPrice + " €'");
+html = html.replace(/(hero_price_amount:\s*')€\d+'/, '$1€' + minPrice + "'");
+for (const meta of PLANS) {
+  html = replaceHtmlMarker(html, 'SCHEMA_PRICE_' + meta.id.toUpperCase(), prices[meta.id].price);
+}
 
 // 1b. static (Ukrainian, default-rendered) amounts / names / descriptions + checkbox values + onclick args
 for (const meta of PRICE_META) {
@@ -107,6 +118,7 @@ for (const meta of PRICE_META) {
   if (meta.kind !== 'plan' && !html.includes('id="' + meta.cbId + '"') && !html.includes('id="' + meta.ampSpanId + '"')) continue;
   if (meta.kind === 'plan' || html.includes('id="' + meta.cbId + '"')) {
     html = setAttrById(html, meta.cbId, 'value', labelUk);
+    if (meta.kind === 'plan') html = setTextById(html, 'tl-plan-opt' + meta.formPlanIndex, labelUk);
   }
   if (meta.kind !== 'plan' && !html.includes('id="' + meta.ampSpanId + '"')) continue;
   html = setTextById(html, meta.ampSpanId, item.price + '€');
@@ -124,19 +136,19 @@ function updateI18nSlice(str, startMarker, endMarker, lang) {
   const m = str.match(re);
   if (!m) throw new Error('i18n slice not found: ' + startMarker);
   let slice = m[2]; // markers (m[1]/m[3]) are intentionally dropped from the output below
+  // Replace key:'...' (the old value may contain escaped quotes)
+  const setKey = (key, val) => {
+    const quoted = "'" + String(val).replace(/\\/g, '\\\\').replace(/'/g, "\\'") + "'";
+    slice = slice.replace(new RegExp('\\b' + key + ":'(?:\\\\.|[^'\\\\])*'"), () => key + ':' + quoted);
+  };
   for (const meta of PRICE_META) {
     const item = prices[meta.id];
     const nameVal = lang === 'uk' ? item.name_uk : item.name_en;
-    slice = slice.replace(new RegExp(meta.tKeyName + ":'[^']*'"), meta.tKeyName + ":'" + nameVal.replace(/'/g, "\\'") + "'");
-    if (meta.tKeyDesc) {
-      const descVal = lang === 'uk' ? item.description_uk : item.description_en;
-      slice = slice.replace(new RegExp(meta.tKeyDesc + ":'[^']*'"), meta.tKeyDesc + ":'" + descVal.replace(/'/g, "\\'") + "'");
-    }
-    const label = composeLabel(meta, item, lang);
-    const formKey = 'form_plan_' + meta.formPlanIndex;
-    slice = slice.replace(new RegExp(formKey + ":'[^']*'"), formKey + ":'" + label.replace(/'/g, "\\'") + "'");
+    setKey(meta.tKeyName, nameVal);
+    if (meta.tKeyDesc) setKey(meta.tKeyDesc, lang === 'uk' ? item.description_uk : item.description_en);
+    setKey('form_plan_' + meta.formPlanIndex, composeLabel(meta, item, lang));
   }
-  return str.replace(re, slice);
+  return str.replace(re, () => slice);
 }
 
 html = updateI18nSlice(html, '/\\*BUILD:I18N_UK_START\\*/', '/\\*BUILD:I18N_UK_END\\*/', 'uk');

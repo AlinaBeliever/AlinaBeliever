@@ -18,24 +18,42 @@ content:
     path: data/prices.json
     format: json
     fields:
-      - name: standard
-        label: "Тариф Standard"
+      - name: landing
+        label: "Пакет: Лендінг"
         type: object
         fields:
           - { name: price, label: "Ціна (число, в євро, без символу €)", type: number }
-          - { name: name_uk, label: "Назва тарифу (українською)", type: string }
-          - { name: name_en, label: "Назва тарифу (англійською)", type: string }
-          - { name: description_uk, label: "Короткий підпис під ціною (українською)", type: string }
-          - { name: description_en, label: "Короткий підпис під ціною (англійською)", type: string }
-      - name: pro
-        label: "Тариф Pro"
+          - { name: name_uk, label: "Назва пакету (українською)", type: string }
+          - { name: name_en, label: "Назва пакету (англійською)", type: string }
+          - { name: description_uk, label: "Опис під ціною (українською)", type: string }
+          - { name: description_en, label: "Опис під ціною (англійською)", type: string }
+      - name: landing_admin
+        label: "Пакет: Лендінг з адмінкою"
         type: object
         fields:
           - { name: price, label: "Ціна (число, в євро, без символу €)", type: number }
-          - { name: name_uk, label: "Назва тарифу (українською)", type: string }
-          - { name: name_en, label: "Назва тарифу (англійською)", type: string }
-          - { name: description_uk, label: "Короткий підпис під ціною (українською)", type: string }
-          - { name: description_en, label: "Короткий підпис під ціною (англійською)", type: string }
+          - { name: name_uk, label: "Назва пакету (українською)", type: string }
+          - { name: name_en, label: "Назва пакету (англійською)", type: string }
+          - { name: description_uk, label: "Опис під ціною (українською)", type: string }
+          - { name: description_en, label: "Опис під ціною (англійською)", type: string }
+      - name: multi
+        label: "Пакет: Багатосторінковий"
+        type: object
+        fields:
+          - { name: price, label: "Ціна (число, в євро, без символу €)", type: number }
+          - { name: name_uk, label: "Назва пакету (українською)", type: string }
+          - { name: name_en, label: "Назва пакету (англійською)", type: string }
+          - { name: description_uk, label: "Опис під ціною (українською)", type: string }
+          - { name: description_en, label: "Опис під ціною (англійською)", type: string }
+      - name: multi_admin
+        label: "Пакет: Багатосторінковий з адмінкою"
+        type: object
+        fields:
+          - { name: price, label: "Ціна (число, в євро, без символу €)", type: number }
+          - { name: name_uk, label: "Назва пакету (українською)", type: string }
+          - { name: name_en, label: "Назва пакету (англійською)", type: string }
+          - { name: description_uk, label: "Опис під ціною (українською)", type: string }
+          - { name: description_en, label: "Опис під ціною (англійською)", type: string }
       - name: seo
         label: "Опція: Поглиблена SEO-оптимізація"
         type: object

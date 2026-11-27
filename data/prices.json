@@ -1,17 +1,31 @@
 {
-  "standard": {
-    "price": 100,
-    "name_uk": "Standard",
-    "name_en": "Standard",
-    "description_uk": "Разова оплата, без абонплати",
-    "description_en": "One-time payment, no subscription"
+  "landing": {
+    "price": 200,
+    "name_uk": "Лендінг",
+    "name_en": "Landing page",
+    "description_uk": "Одна сторінка з усім головним: хто ви, що пропонуєте, скільки коштує і як з вами зв'язатися.",
+    "description_en": "One page with all the essentials: who you are, what you offer, what it costs and how to reach you."
   },
-  "pro": {
-    "price": 180,
-    "name_uk": "Pro",
-    "name_en": "Pro",
-    "description_uk": "Разова оплата, без абонплати",
-    "description_en": "One-time payment, no subscription"
+  "landing_admin": {
+    "price": 300,
+    "name_uk": "Лендінг з адмінкою",
+    "name_en": "Landing page with admin panel",
+    "description_uk": "Та сама одна сторінка, але тексти, ціни й фото ви оновлюєте самі, коли потрібно.",
+    "description_en": "The same single page, but you update texts, prices and photos yourself whenever you need."
+  },
+  "multi": {
+    "price": 500,
+    "name_uk": "Багатосторінковий",
+    "name_en": "Multi-page website",
+    "description_uk": "Кілька сторінок: окремо послуги, про вас, роботи, контакти. Для бізнесу, якому тісно на одній.",
+    "description_en": "Several pages: services, about you, your work and contacts. For a business that has outgrown one page."
+  },
+  "multi_admin": {
+    "price": 700,
+    "name_uk": "Багатосторінковий з адмінкою",
+    "name_en": "Multi-page website with admin panel",
+    "description_uk": "Повноцінний сайт на кілька сторінок, де весь вміст ви редагуєте самі.",
+    "description_en": "A full multi-page website where you edit all the content yourself."
   },
   "seo": {
     "price": 40,

@@ -14,7 +14,7 @@
 </script>
 <!-- Primary SEO -->
 <title>AlinaBeliever — Сайти на замовлення до 5 днів</title>
-<meta name="description" content="Розробляю сучасні сайти для малого та середнього бізнесу — швидко, якісно, з повною передачею прав. Тарифи від 100€. Результат до 5 днів." />
+<meta name="description" content="Розробляю сучасні сайти для малого та середнього бізнесу — швидко, якісно, з повною передачею прав. Тарифи від 200€. Результат до 5 днів." />
 <meta name="keywords" content="сайт на замовлення, розробка сайту, вебсайт для бізнесу, створення сайту, AlinaBeliever, сайт для малого бізнесу" />
 <meta name="author" content="AlinaBeliever" />
 <meta name='freelancehunt' content='e587ade072040e7'>
@@ -27,7 +27,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://alinabeliever.com/" />
 <meta property="og:title" content="AlinaBeliever — Сайти на замовлення до 5 днів" />
-<meta property="og:description" content="Розробляю сучасні сайти для малого та середнього бізнесу — швидко, якісно, з повною передачею прав. Тарифи від 100€." />
+<meta property="og:description" content="Розробляю сучасні сайти для малого та середнього бізнесу — швидко, якісно, з повною передачею прав. Тарифи від 200€." />
 <meta property="og:image" content="https://alinabeliever.com/og-image.jpg" />
 <meta property="og:image:secure_url" content="https://alinabeliever.com/og-image.jpg" />
 <meta property="og:image:type" content="image/jpeg" />
@@ -81,7 +81,7 @@
 "email": "alinabeliever.digital@gmail.com",
 "description": "Розробляю сучасні сайти для малого та середнього бізнесу — швидко, якісно, з повною передачею прав.",
 "founder": { "@id": "https://alinabeliever.com/#person" },
-"priceRange": "€100–€180",
+"priceRange": "€200–€700",
 "areaServed": ["UA", "EU"],
 "sameAs": [
 "https://www.instagram.com/alina.believer",
@@ -90,17 +90,31 @@
 "makesOffer": [
 {
 "@type": "Offer",
-"name": "Standard",
-"price": "<!--BUILD:SCHEMA_PRICE_STANDARD-->100<!--/BUILD:SCHEMA_PRICE_STANDARD-->",
+"name": "Лендінг",
+"price": "<!--BUILD:SCHEMA_PRICE_LANDING-->200<!--/BUILD:SCHEMA_PRICE_LANDING-->",
 "priceCurrency": "EUR",
-"itemOffered": { "@type": "Service", "name": "Сайт-візитка (до 4-5 секцій)" }
+"itemOffered": { "@type": "Service", "name": "Лендінг" }
 },
 {
 "@type": "Offer",
-"name": "Pro",
-"price": "<!--BUILD:SCHEMA_PRICE_PRO-->180<!--/BUILD:SCHEMA_PRICE_PRO-->",
+"name": "Лендінг з адмінкою",
+"price": "<!--BUILD:SCHEMA_PRICE_LANDING_ADMIN-->300<!--/BUILD:SCHEMA_PRICE_LANDING_ADMIN-->",
 "priceCurrency": "EUR",
-"itemOffered": { "@type": "Service", "name": "Багатосторінковий сайт" }
+"itemOffered": { "@type": "Service", "name": "Лендінг з адмінкою" }
+},
+{
+"@type": "Offer",
+"name": "Багатосторінковий",
+"price": "<!--BUILD:SCHEMA_PRICE_MULTI-->500<!--/BUILD:SCHEMA_PRICE_MULTI-->",
+"priceCurrency": "EUR",
+"itemOffered": { "@type": "Service", "name": "Багатосторінковий" }
+},
+{
+"@type": "Offer",
+"name": "Багатосторінковий з адмінкою",
+"price": "<!--BUILD:SCHEMA_PRICE_MULTI_ADMIN-->700<!--/BUILD:SCHEMA_PRICE_MULTI_ADMIN-->",
+"priceCurrency": "EUR",
+"itemOffered": { "@type": "Service", "name": "Багатосторінковий з адмінкою" }
 }
 ]
 },
@@ -604,7 +618,7 @@ body:not(.js-enabled) .wizard-submit{display:inline-flex;}
 @keyframes pricingCardFromRight{from{opacity:0;transform:translate3d(150px,-55px,0) rotate(7deg)}to{opacity:1;transform:translate3d(0,0,0) rotate(0)}}
 #pricing .pricing-card-animation{opacity:0;transform:translate3d(0,0,0);will-change:opacity,transform;}
 #pricing .pricing-card-animation.is-pricing-visible{animation:pricingCardFromLeft .85s cubic-bezier(.2,.75,.25,1) both;}
-#pricing .pricing-card-animation:nth-child(2).is-pricing-visible{animation-name:pricingCardFromRight;animation-delay:.12s;}
+#pricing .pricing-card-animation:nth-child(even).is-pricing-visible{animation-name:pricingCardFromRight;animation-delay:.12s;}
 #contact{padding-bottom:1.5rem!important;}
 footer{padding-top:2rem!important;}
 .process-marker .font-mono{color:inherit;}
@@ -749,7 +763,7 @@ Alina<span class="text-accent italic">Believer</span>
 </p>
 <div class="hero-price">
 <span class="hero-price-label" id="tl-hero-price-prefix">Від</span>
-<span class="hero-price-amount" id="tl-hero-price-amount">100 €</span>
+<span class="hero-price-amount" id="tl-hero-price-amount">200 €</span>
 </div>
 <div class="flex flex-col sm:flex-row gap-4 items-center justify-center lg:justify-start animate-fade-up mb-10" style="animation-delay:0.3s;">
 <a href="#pricing" class="btn-primary">
@@ -861,7 +875,7 @@ Alina<span class="text-accent italic">Believer</span>
 </section>
 <hr class="divider max-w-6xl mx-auto" />
 <!-- PRICING -->
-<section id="pricing" class="py-24 md:py-32 px-6 max-w-5xl mx-auto">
+<section id="pricing" class="py-24 md:py-32 px-6 max-w-6xl mx-auto">
 <div class="text-center mb-16">
 <p class="section-label reveal"><span id="tl-pr-label">— Тарифи</span></p>
 <h2 class="font-display text-4xl md:text-5xl font-semibold leading-tight reveal reveal-delay-1">
@@ -869,109 +883,149 @@ Alina<span class="text-accent italic">Believer</span>
 </h2>
 <p class="text-muted mt-4 text-lg reveal reveal-delay-2"><span id="tl-pr-sub">Обирайте пакет, що підходить вашому бізнесу</span></p>
 </div>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-3xl mx-auto">
-<!-- Standard -->
-<div class="bg-white rounded-2xl p-8 card-hover pricing-card-animation border border-ink/5 flex flex-col">
-<div class="mb-6">
-<p class="font-mono text-sm text-muted mb-2" id="tl-pr-std">Standard</p>
-<div class="flex items-baseline gap-2 mb-1">
-<span class="font-display text-5xl font-semibold" id="price-standard-amount">100€</span>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-xl sm:max-w-3xl lg:max-w-none mx-auto">
+<!-- Лендінг -->
+<div class="bg-white rounded-2xl p-6 card-hover pricing-card-animation border border-ink/5 flex flex-col">
+<span class="self-start text-xs font-semibold py-1 px-3 rounded-full font-mono mb-5" id="tl-pr-landing-badge" style="border:1px solid var(--border);color:var(--text);">Без адмінки</span>
+<h3 class="font-display text-xl font-semibold leading-snug mb-3" id="tl-pr-landing">Лендінг</h3>
+<div class="mb-4">
+<span class="font-display text-5xl font-semibold" id="price-landing-amount">200€</span>
 </div>
-<p class="text-muted text-sm" id="tl-pr-std-note">Разова оплата, без абонплати</p>
-</div>
+<p class="text-muted text-sm leading-relaxed mb-6" id="tl-pr-landing-note">Одна сторінка з усім головним: хто ви, що пропонуєте, скільки коштує і як з вами зв'язатися.</p>
 <hr class="divider mb-6" />
 <div class="space-y-3 mb-8">
 <div class="check-item">
 <div class="check-icon w-5 h-5 rounded-full bg-accent-light flex items-center justify-center flex-shrink-0">
 <svg class="w-3 h-3 text-accent" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
 </div>
-<span class="text-sm leading-relaxed" id="tl-pr-std-f1">Сайт-візитка (до 4-5 секцій)</span>
+<span class="text-sm leading-relaxed" id="tl-pr-landing-f1">одна сторінка</span>
 </div>
 <div class="check-item">
 <div class="check-icon w-5 h-5 rounded-full bg-accent-light flex items-center justify-center flex-shrink-0">
 <svg class="w-3 h-3 text-accent" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
 </div>
-<span class="text-sm leading-relaxed" id="tl-pr-std-f2">Адаптивний дизайн</span>
+<span class="text-sm leading-relaxed" id="tl-pr-landing-f2">версія для телефона</span>
 </div>
 <div class="check-item">
 <div class="check-icon w-5 h-5 rounded-full bg-accent-light flex items-center justify-center flex-shrink-0">
 <svg class="w-3 h-3 text-accent" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
 </div>
-<span class="text-sm leading-relaxed" id="tl-pr-std-f3">Форма зв'язку</span>
-</div>
-<div class="check-item">
-<div class="check-icon w-5 h-5 rounded-full bg-accent-light flex items-center justify-center flex-shrink-0">
-<svg class="w-3 h-3 text-accent" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-</div>
-<span class="text-sm leading-relaxed" id="tl-pr-std-f4">Повна передача прав</span>
-</div>
-<div class="check-item">
-<div class="check-icon w-5 h-5 rounded-full bg-accent-light flex items-center justify-center flex-shrink-0">
-<svg class="w-3 h-3 text-accent" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-</div>
-<span class="text-sm leading-relaxed" id="tl-pr-std-f5">Підключення домену</span>
-</div>
-<div class="check-item">
-<div class="check-icon w-5 h-5 rounded-full bg-accent-light flex items-center justify-center flex-shrink-0">
-<svg class="w-3 h-3 text-accent" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-</div>
-<span class="text-sm leading-relaxed" id="tl-pr-std-f6">Швидкий сервер без абонплати</span>
-</div>
-<div class="check-item">
-<div class="check-icon w-5 h-5 rounded-full bg-accent-light flex items-center justify-center flex-shrink-0">
-<svg class="w-3 h-3 text-accent" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-</div>
-<span class="text-sm leading-relaxed" id="tl-pr-std-f7">Базова SEO-оптимізація</span>
+<span class="text-sm leading-relaxed" id="tl-pr-landing-f3">базове SEO</span>
 </div>
 </div>
-<button id="btn-order-standard" onclick="selectPlan('Standard — 100€')" class="btn-outline w-full justify-center mt-auto">
-<span id="tl-pr-std-btn">Замовити Standard</span>
+<button id="btn-order-landing" onclick="selectPlan('Лендінг — 200€')" class="btn-outline w-full justify-center mt-auto">
+<span id="tl-pr-landing-btn">Хочу цей пакет</span>
 </button>
 </div>
-<!-- Pro -->
-<div class="rounded-2xl p-8 card-hover pricing-card-animation relative overflow-hidden flex flex-col" style="background:var(--accent-hover);">
-<!-- Popular badge -->
-<div class="absolute top-6 right-6">
-<span class="text-xs font-semibold py-1 px-3 rounded-full font-mono" id="tl-pr-pro-popular" style="background:rgba(255,255,255,0.2);color:#FFFFFF;">Популярний</span>
+<!-- Лендінг з адмінкою -->
+<div class="bg-white rounded-2xl p-6 card-hover pricing-card-animation border border-ink/5 flex flex-col">
+<span class="self-start text-xs font-semibold py-1 px-3 rounded-full font-mono mb-5" id="tl-pr-landing-admin-badge" style="background:var(--accent-hover);color:#FFFFFF;border:1px solid var(--accent-hover);">З адмінкою</span>
+<h3 class="font-display text-xl font-semibold leading-snug mb-3" id="tl-pr-landing-admin">Лендінг з адмінкою</h3>
+<div class="mb-4">
+<span class="font-display text-5xl font-semibold" id="price-landing-admin-amount">300€</span>
 </div>
-<!-- Decorative circle -->
-<div class="absolute -bottom-12 -right-12 w-40 h-40 rounded-full border" style="border-color:rgba(255,255,255,0.15);"></div>
-<div class="mb-6">
-<p class="font-mono text-sm mb-2" id="tl-pr-pro" style="color:rgba(255,255,255,0.92);">Pro</p>
-<div class="flex items-baseline gap-2 mb-1">
-<span class="font-display text-5xl font-semibold" id="price-pro-amount" style="color:#FFFFFF;">180€</span>
-</div>
-<p class="text-sm" id="tl-pr-pro-note" style="color:rgba(255,255,255,0.92);">Разова оплата, без абонплати</p>
-</div>
-<hr style="border:none;border-top:1px solid rgba(255,255,255,0.2);margin-bottom:24px;" />
+<p class="text-muted text-sm leading-relaxed mb-6" id="tl-pr-landing-admin-note">Та сама одна сторінка, але тексти, ціни й фото ви оновлюєте самі, коли потрібно.</p>
+<hr class="divider mb-6" />
 <div class="space-y-3 mb-8">
 <div class="check-item">
-<div class="check-icon w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0" style="background:rgba(255,255,255,0.2);">
-<svg class="w-3 h-3" style="color:#FFFFFF;" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+<div class="check-icon w-5 h-5 rounded-full bg-accent-light flex items-center justify-center flex-shrink-0">
+<svg class="w-3 h-3 text-accent" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
 </div>
-<span class="text-sm leading-relaxed" id="tl-pr-pro-f4" style="color:rgba(255,255,255,0.92);">Все, що входить у Standard</span>
-</div>
-<div class="check-item">
-<div class="check-icon w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0" style="background:rgba(255,255,255,0.2);">
-<svg class="w-3 h-3" style="color:#FFFFFF;" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-</div>
-<span class="text-sm leading-relaxed" id="tl-pr-pro-f1" style="color:rgba(255,255,255,0.92);">Багатосторінковий сайт</span>
+<span class="text-sm leading-relaxed" id="tl-pr-landing-admin-f1">одна сторінка</span>
 </div>
 <div class="check-item">
-<div class="check-icon w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0" style="background:rgba(255,255,255,0.2);">
-<svg class="w-3 h-3" style="color:#FFFFFF;" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+<div class="check-icon w-5 h-5 rounded-full bg-accent-light flex items-center justify-center flex-shrink-0">
+<svg class="w-3 h-3 text-accent" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
 </div>
-<span class="text-sm leading-relaxed" id="tl-pr-pro-f2" style="color:rgba(255,255,255,0.92);">Великий каталог / прайс</span>
+<span class="text-sm leading-relaxed" id="tl-pr-landing-admin-f2">адмінка для текстів, цін і фото</span>
 </div>
 <div class="check-item">
-<div class="check-icon w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0" style="background:rgba(255,255,255,0.2);">
-<svg class="w-3 h-3" style="color:#FFFFFF;" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+<div class="check-icon w-5 h-5 rounded-full bg-accent-light flex items-center justify-center flex-shrink-0">
+<svg class="w-3 h-3 text-accent" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
 </div>
-<span class="text-sm leading-relaxed" id="tl-pr-pro-f3" style="color:rgba(255,255,255,0.92);">Галерея, команда, кастомна логіка</span>
+<span class="text-sm leading-relaxed" id="tl-pr-landing-admin-f3">версія для телефона</span>
+</div>
+<div class="check-item">
+<div class="check-icon w-5 h-5 rounded-full bg-accent-light flex items-center justify-center flex-shrink-0">
+<svg class="w-3 h-3 text-accent" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+</div>
+<span class="text-sm leading-relaxed" id="tl-pr-landing-admin-f4">базове SEO</span>
 </div>
 </div>
-<button id="btn-order-pro" onclick="selectPlan('Pro — 180€')" class="pro-cta w-full justify-center mt-auto">
-<span id="tl-pr-pro-btn">Замовити Pro</span>
+<button id="btn-order-landing-admin" onclick="selectPlan('Лендінг з адмінкою — 300€')" class="btn-outline w-full justify-center mt-auto">
+<span id="tl-pr-landing-admin-btn">Хочу цей пакет</span>
+</button>
+</div>
+<!-- Багатосторінковий -->
+<div class="bg-white rounded-2xl p-6 card-hover pricing-card-animation border border-ink/5 flex flex-col">
+<span class="self-start text-xs font-semibold py-1 px-3 rounded-full font-mono mb-5" id="tl-pr-multi-badge" style="border:1px solid var(--border);color:var(--text);">Без адмінки</span>
+<h3 class="font-display text-xl font-semibold leading-snug mb-3" id="tl-pr-multi">Багатосторінковий</h3>
+<div class="mb-4">
+<span class="font-display text-5xl font-semibold" id="price-multi-amount">500€</span>
+</div>
+<p class="text-muted text-sm leading-relaxed mb-6" id="tl-pr-multi-note">Кілька сторінок: окремо послуги, про вас, роботи, контакти. Для бізнесу, якому тісно на одній.</p>
+<hr class="divider mb-6" />
+<div class="space-y-3 mb-8">
+<div class="check-item">
+<div class="check-icon w-5 h-5 rounded-full bg-accent-light flex items-center justify-center flex-shrink-0">
+<svg class="w-3 h-3 text-accent" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+</div>
+<span class="text-sm leading-relaxed" id="tl-pr-multi-f1">кілька сторінок</span>
+</div>
+<div class="check-item">
+<div class="check-icon w-5 h-5 rounded-full bg-accent-light flex items-center justify-center flex-shrink-0">
+<svg class="w-3 h-3 text-accent" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+</div>
+<span class="text-sm leading-relaxed" id="tl-pr-multi-f2">версія для телефона</span>
+</div>
+<div class="check-item">
+<div class="check-icon w-5 h-5 rounded-full bg-accent-light flex items-center justify-center flex-shrink-0">
+<svg class="w-3 h-3 text-accent" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+</div>
+<span class="text-sm leading-relaxed" id="tl-pr-multi-f3">базове SEO на кожній сторінці</span>
+</div>
+</div>
+<button id="btn-order-multi" onclick="selectPlan('Багатосторінковий — 500€')" class="btn-outline w-full justify-center mt-auto">
+<span id="tl-pr-multi-btn">Хочу цей пакет</span>
+</button>
+</div>
+<!-- Багатосторінковий з адмінкою -->
+<div class="bg-white rounded-2xl p-6 card-hover pricing-card-animation border border-ink/5 flex flex-col">
+<span class="self-start text-xs font-semibold py-1 px-3 rounded-full font-mono mb-5" id="tl-pr-multi-admin-badge" style="background:var(--accent-hover);color:#FFFFFF;border:1px solid var(--accent-hover);">З адмінкою</span>
+<h3 class="font-display text-xl font-semibold leading-snug mb-3" id="tl-pr-multi-admin">Багатосторінковий з адмінкою</h3>
+<div class="mb-4">
+<span class="font-display text-5xl font-semibold" id="price-multi-admin-amount">700€</span>
+</div>
+<p class="text-muted text-sm leading-relaxed mb-6" id="tl-pr-multi-admin-note">Повноцінний сайт на кілька сторінок, де весь вміст ви редагуєте самі.</p>
+<hr class="divider mb-6" />
+<div class="space-y-3 mb-8">
+<div class="check-item">
+<div class="check-icon w-5 h-5 rounded-full bg-accent-light flex items-center justify-center flex-shrink-0">
+<svg class="w-3 h-3 text-accent" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+</div>
+<span class="text-sm leading-relaxed" id="tl-pr-multi-admin-f1">кілька сторінок</span>
+</div>
+<div class="check-item">
+<div class="check-icon w-5 h-5 rounded-full bg-accent-light flex items-center justify-center flex-shrink-0">
+<svg class="w-3 h-3 text-accent" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+</div>
+<span class="text-sm leading-relaxed" id="tl-pr-multi-admin-f2">адмінка для текстів, цін і фото</span>
+</div>
+<div class="check-item">
+<div class="check-icon w-5 h-5 rounded-full bg-accent-light flex items-center justify-center flex-shrink-0">
+<svg class="w-3 h-3 text-accent" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+</div>
+<span class="text-sm leading-relaxed" id="tl-pr-multi-admin-f3">версія для телефона</span>
+</div>
+<div class="check-item">
+<div class="check-icon w-5 h-5 rounded-full bg-accent-light flex items-center justify-center flex-shrink-0">
+<svg class="w-3 h-3 text-accent" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+</div>
+<span class="text-sm leading-relaxed" id="tl-pr-multi-admin-f4">базове SEO на кожній сторінці</span>
+</div>
+</div>
+<button id="btn-order-multi-admin" onclick="selectPlan('Багатосторінковий з адмінкою — 700€')" class="btn-outline w-full justify-center mt-auto">
+<span id="tl-pr-multi-admin-btn">Хочу цей пакет</span>
 </button>
 </div>
 </div>
@@ -1287,8 +1341,10 @@ Alina<span class="text-accent italic">Believer</span>
 <fieldset class="border-0 p-0 m-0">
 <legend class="wizard-step-heading" id="tl-form-step3" tabindex="-1">Що вам потрібно?</legend>
 <div class="wizard-choice-group" id="plan-group">
-<label class="wizard-choice"><input type="radio" id="plan-cb-standard" name="plan" value="Standard — 100€" required><span id="tl-plan-opt1">Standard (100 €)</span></label>
-<label class="wizard-choice"><input type="radio" id="plan-cb-pro" name="plan" value="Pro — 180€"><span id="tl-plan-opt2">Pro (180 €)</span></label>
+<label class="wizard-choice"><input type="radio" id="plan-cb-landing" name="plan" value="Лендінг — 200€" required><span id="tl-plan-opt1">Лендінг — 200€</span></label>
+<label class="wizard-choice"><input type="radio" id="plan-cb-landing-admin" name="plan" value="Лендінг з адмінкою — 300€"><span id="tl-plan-opt2">Лендінг з адмінкою — 300€</span></label>
+<label class="wizard-choice"><input type="radio" id="plan-cb-multi" name="plan" value="Багатосторінковий — 500€"><span id="tl-plan-opt8">Багатосторінковий — 500€</span></label>
+<label class="wizard-choice"><input type="radio" id="plan-cb-multi-admin" name="plan" value="Багатосторінковий з адмінкою — 700€"><span id="tl-plan-opt9">Багатосторінковий з адмінкою — 700€</span></label>
 <label class="wizard-choice"><input type="radio" name="plan" value="Консультація"><span id="tl-plan-opt7">Ще не знаю, потрібна порада</span></label>
 </div>
 </fieldset>
@@ -1573,7 +1629,7 @@ nav_cta: 'Замовити сайт',
 hero_tag: '',
 hero_h1a_prefix:'Сайт для ', hero_h1a_target:'вашого', hero_h1a_suffix:' бізнесу', hero_h1b: 'за 5 днів', hero_h1c: '— без шаблонів і абонплати',
 hero_sub: 'Сучасні сайти, які залучають клієнтів з першого дня.',
-hero_price_prefix: 'Від', hero_price_amount: '100 €', hero_status: 'Відкрита до нових проєктів',
+hero_price_prefix: 'Від', hero_price_amount: '200 €', hero_status: 'Відкрита до нових проєктів',
 hero_note: 'Ваш бізнес — не як у всіх. І сайт теж.',
 hero_photo_alt: 'Аліна Кондратенко — веброзробниця',
 hero_btn1: 'Переглянути тарифи', hero_btn2: 'Портфоліо',
@@ -1597,21 +1653,24 @@ p4_t:'Запуск та передача', p4_d:'Публікую сайт, пі
 pr_label:'— Тарифи',
 pr_h2:'Прозора вартість,<br/>без прихованих платежів',
 pr_sub:'Обирайте пакет, що підходить вашому бізнесу',
-pr_std:'Standard', pr_std_note:'Разова оплата, без абонплати',
-pr_std_f1:'Сайт-візитка (до 4-5 секцій)',
-pr_std_f2:'Адаптивний дизайн',
-pr_std_f3:"Форма зв'язку",
-pr_std_f4:'Повна передача прав',
-pr_std_f5:'Підключення домену',
-pr_std_f6:'Швидкий сервер без абонплати',
-pr_std_f7:'Базова SEO-оптимізація',
-pr_std_btn:'Замовити Standard',
-pr_pro:'Pro', pr_pro_note:'Разова оплата, без абонплати', pr_pro_popular:'Популярний',
-pr_pro_f1:'Багатосторінковий сайт',
-pr_pro_f2:'Великий каталог / прайс',
-pr_pro_f3:'Галерея, команда, кастомна логіка',
-pr_pro_f4:'Все, що входить у Standard',
-pr_pro_btn:'Замовити Pro',
+pr_landing:'Лендінг', pr_landing_note:'Одна сторінка з усім головним: хто ви, що пропонуєте, скільки коштує і як з вами зв\'язатися.', pr_landing_badge:'Без адмінки', pr_landing_btn:'Хочу цей пакет',
+pr_landing_f1:'одна сторінка',
+pr_landing_f2:'версія для телефона',
+pr_landing_f3:'базове SEO',
+pr_landing_admin:'Лендінг з адмінкою', pr_landing_admin_note:'Та сама одна сторінка, але тексти, ціни й фото ви оновлюєте самі, коли потрібно.', pr_landing_admin_badge:'З адмінкою', pr_landing_admin_btn:'Хочу цей пакет',
+pr_landing_admin_f1:'одна сторінка',
+pr_landing_admin_f2:'адмінка для текстів, цін і фото',
+pr_landing_admin_f3:'версія для телефона',
+pr_landing_admin_f4:'базове SEO',
+pr_multi:'Багатосторінковий', pr_multi_note:'Кілька сторінок: окремо послуги, про вас, роботи, контакти. Для бізнесу, якому тісно на одній.', pr_multi_badge:'Без адмінки', pr_multi_btn:'Хочу цей пакет',
+pr_multi_f1:'кілька сторінок',
+pr_multi_f2:'версія для телефона',
+pr_multi_f3:'базове SEO на кожній сторінці',
+pr_multi_admin:'Багатосторінковий з адмінкою', pr_multi_admin_note:'Повноцінний сайт на кілька сторінок, де весь вміст ви редагуєте самі.', pr_multi_admin_badge:'З адмінкою', pr_multi_admin_btn:'Хочу цей пакет',
+pr_multi_admin_f1:'кілька сторінок',
+pr_multi_admin_f2:'адмінка для текстів, цін і фото',
+pr_multi_admin_f3:'версія для телефона',
+pr_multi_admin_f4:'базове SEO на кожній сторінці',
 pr_note:'Не впевнені що обрати? Напишіть — безкоштовно проконсультую та допоможу визначитися.',
 sup_label:'— Опції',
 sup_h2:'Опції до будь-якого тарифу',
@@ -1649,9 +1708,11 @@ con_sub:'Відповім протягом кількох годин — кон�
 form_name:"Ваше ім'я *", form_name_err:"Будь ласка, введіть ваше ім'я",
 form_phone:'Телефон', form_phone_err:'Вкажіть телефон або нік у Telegram', form_tg:'Або нік у Telegram',
 form_plan:'Мене цікавить *', form_plan_hint:'(можна обрати декілька)', form_plan_ph:'Оберіть варіант(и)',
-form_plan_1:'Standard (100 €)', form_plan_2:'Pro (180 €)',
+form_plan_1:'Лендінг — 200€', form_plan_2:'Лендінг з адмінкою — 300€',
 form_plan_3:'Опція: Поглиблена SEO-оптимізація — 40€', form_plan_4:'Опція: Поглиблена оптимізація швидкості — 20€',
 form_plan_5:'Опція: Підтримка 1 міс (3 правки) — 50€', form_plan_6:'Всі 3 опції разом — 80€',
+form_plan_8:'Багатосторінковий — 500€',
+form_plan_9:'Багатосторінковий з адмінкою — 700€',
 form_plan_7:'Ще не знаю, потрібна порада',
 form_step1:'Як вас звати?', form_step1_help:'Це допоможе звернутися до вас особисто.',
 form_step2:'Який у вас бізнес?', form_step3:'Що вам потрібно?', form_step4:"Як з вами зв'язатися?",
@@ -1705,7 +1766,7 @@ nav_cta:'Order a Website',
 hero_tag:'',
 hero_h1a_prefix:'A website for ', hero_h1a_target:'your', hero_h1a_suffix:' business', hero_h1b:'in 5 days', hero_h1c:'— no templates, no subscription',
 hero_sub:'Modern websites that attract clients from day one.',
-hero_price_prefix:'From', hero_price_amount:'€100', hero_status:'Open for new projects',
+hero_price_prefix:'From', hero_price_amount:'€200', hero_status:'Open for new projects',
 hero_note:"Your business isn't like everyone else's. Neither is your website.",
 hero_photo_alt:'Alina Kondratenko — Web Developer',
 hero_btn1:'View pricing', hero_btn2:'Portfolio',
@@ -1729,21 +1790,24 @@ p4_t:'Launch & Handover', p4_d:'I publish the site, connect the domain and hand 
 pr_label:'— Pricing',
 pr_h2:'Transparent pricing,<br/>no hidden fees',
 pr_sub:'Choose the package that fits your business',
-pr_std:'Standard', pr_std_note:'One-time payment, no subscription',
-pr_std_f1:'One-page website (4-5 sections)',
-pr_std_f2:'Responsive design',
-pr_std_f3:'Contact form',
-pr_std_f4:'Full ownership',
-pr_std_f5:'Domain connected',
-pr_std_f6:'Fast server, no monthly fee',
-pr_std_f7:'Basic SEO optimization',
-pr_std_btn:'Order Standard',
-pr_pro:'Pro', pr_pro_note:'One-time payment, no subscription', pr_pro_popular:'Popular',
-pr_pro_f1:'Multi-page website',
-pr_pro_f2:'Large catalog / price list',
-pr_pro_f3:'Gallery, team, custom logic',
-pr_pro_f4:'Everything in Standard',
-pr_pro_btn:'Order Pro',
+pr_landing:'Landing page', pr_landing_note:'One page with all the essentials: who you are, what you offer, what it costs and how to reach you.', pr_landing_badge:'No admin panel', pr_landing_btn:'I want this package',
+pr_landing_f1:'one page',
+pr_landing_f2:'mobile version',
+pr_landing_f3:'basic SEO',
+pr_landing_admin:'Landing page with admin panel', pr_landing_admin_note:'The same single page, but you update texts, prices and photos yourself whenever you need.', pr_landing_admin_badge:'With admin panel', pr_landing_admin_btn:'I want this package',
+pr_landing_admin_f1:'one page',
+pr_landing_admin_f2:'admin panel for texts, prices and photos',
+pr_landing_admin_f3:'mobile version',
+pr_landing_admin_f4:'basic SEO',
+pr_multi:'Multi-page website', pr_multi_note:'Several pages: services, about you, your work and contacts. For a business that has outgrown one page.', pr_multi_badge:'No admin panel', pr_multi_btn:'I want this package',
+pr_multi_f1:'several pages',
+pr_multi_f2:'mobile version',
+pr_multi_f3:'basic SEO on every page',
+pr_multi_admin:'Multi-page website with admin panel', pr_multi_admin_note:'A full multi-page website where you edit all the content yourself.', pr_multi_admin_badge:'With admin panel', pr_multi_admin_btn:'I want this package',
+pr_multi_admin_f1:'several pages',
+pr_multi_admin_f2:'admin panel for texts, prices and photos',
+pr_multi_admin_f3:'mobile version',
+pr_multi_admin_f4:'basic SEO on every page',
 pr_note:'Not sure which to choose? Write to me — free consultation included.',
 sup_label:'— Add-ons',
 sup_h2:'Options for any package',
@@ -1781,9 +1845,11 @@ con_sub:'I’ll reply within a few hours — the consultation is free',
 form_name:'Your name *', form_name_err:'Please enter your name',
 form_phone:'Phone', form_phone_err:'Please enter a phone number or Telegram username', form_tg:'Or your Telegram username',
 form_plan:"I'm interested in *", form_plan_hint:'(you can select several)', form_plan_ph:'Choose option(s)',
-form_plan_1:'Standard (€100)', form_plan_2:'Pro (€180)',
+form_plan_1:'Landing page — 200€', form_plan_2:'Landing page with admin panel — 300€',
 form_plan_3:'Option: Advanced SEO optimization — 40€', form_plan_4:'Option: Advanced speed optimization — 20€',
 form_plan_5:'Option: 1-month support (3 revisions) — 50€', form_plan_6:'All 3 options bundled — 80€',
+form_plan_8:'Multi-page website — 500€',
+form_plan_9:'Multi-page website with admin panel — 700€',
 form_plan_7:'Not sure yet, I need advice',
 form_step1:'What is your name?', form_step1_help:'So I know how to address you.',
 form_step2:'What kind of business do you have?', form_step3:'What do you need?', form_step4:'How can I contact you?',
@@ -1847,8 +1913,8 @@ document.title = lang === 'uk'
 : 'AlinaBeliever — Custom Websites in Up to 5 Days';
 const metaDescription = document.querySelector('meta[name="description"]');
 if (metaDescription) metaDescription.content = lang === 'uk'
-? 'Розробляю сучасні сайти для малого та середнього бізнесу — швидко, якісно, з повною передачею прав. Тарифи від 100€. Результат до 5 днів.'
-: 'I build modern websites for small and medium businesses — fast, high quality, with full ownership transfer. Prices from €100. Ready in up to 5 days.';
+? 'Розробляю сучасні сайти для малого та середнього бізнесу — швидко, якісно, з повною передачею прав. Тарифи від 200€. Результат до 5 днів.'
+: 'I build modern websites for small and medium businesses — fast, high quality, with full ownership transfer. Prices from €200. Ready in up to 5 days.';
 ['btn-uk','btn-uk-mob','btn-uk-nav'].forEach(id => {
 const el = document.getElementById(id);
 if(el) el.classList.toggle('active-lang', lang === 'uk');
@@ -1909,15 +1975,11 @@ setText('tl-p'+i+'d', t['p'+i+'_d']);
 setText('tl-pr-label', t.pr_label);
 setText('tl-pr-h2', t.pr_h2);
 setText('tl-pr-sub', t.pr_sub);
-setText('tl-pr-std', t.pr_std);
-setText('tl-pr-std-note', t.pr_std_note);
-for(let i=1;i<=7;i++) setText('tl-pr-std-f'+i, t['pr_std_f'+i]);
-setText('tl-pr-std-btn', t.pr_std_btn);
-setText('tl-pr-pro', t.pr_pro);
-setText('tl-pr-pro-note', t.pr_pro_note);
-setText('tl-pr-pro-popular', t.pr_pro_popular);
-for(let i=1;i<=4;i++) setText('tl-pr-pro-f'+i, t['pr_pro_f'+i]);
-setText('tl-pr-pro-btn', t.pr_pro_btn);
+['landing','landing_admin','multi','multi_admin'].forEach(key => {
+const id = 'tl-pr-' + key.replace('_', '-');
+setText(id, t['pr_' + key]);
+['note','badge','btn','f1','f2','f3','f4'].forEach(p => setText(id + '-' + p, t['pr_' + key + '_' + p]));
+});
 setText('tl-pr-note', t.pr_note);
 setText('tl-sup-label', t.sup_label);
 setText('tl-sup-h2', t.sup_h2);
@@ -1964,7 +2026,7 @@ setText('tl-form-tg-label', t.form_tg);
 setText('tl-plan-label', t.form_plan);
 setText('tl-plan-hint', t.form_plan_hint);
 setText('tl-plan-err', t.form_plan_err || '');
-for(let i=1;i<=7;i++) setText('tl-plan-opt'+i, t['form_plan_'+i]);
+for(let i=1;i<=9;i++) setText('tl-plan-opt'+i, t['form_plan_'+i]);
 const planBtnText = document.getElementById('plan-btn-text');
 if (planBtnText) {
 planBtnText.dataset.placeholder = t.form_plan_ph;
