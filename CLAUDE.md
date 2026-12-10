@@ -2,12 +2,12 @@
 
 ## Як влаштовано
 - `src/` — файли сайту (`index.html`, `tailwind.css`, фото, фавіконки).
-- `data/prices.json`, `data/gallery.json` — ціни й портфоліо. Власниця редагує їх через Pages CMS (`.pages.yml`).
+- `data/prices.json`, `data/gallery.json` — ціни й портфоліо. Власниця змінює їх лише через Claude Code.
 - `build.js` підставляє ціни й галерею в `src/index.html` і пише результат у `dist/`.
 - Публікація: push у гілку `main` на GitHub → Netlify сам запускає `node build.js` і публікує `dist/` (див. `netlify.toml`).
 
 ## Перед роботою
-Виконай `git pull`: зміни з Pages CMS комітяться прямо на GitHub.
+Виконай `git pull`, щоб мати останню версію з GitHub.
 
 ## Tailwind CSS
 - Після будь-яких змін у HTML-класах перезбирай tailwind.css командою
