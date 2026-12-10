@@ -10,6 +10,7 @@ const DIST = path.join(ROOT, 'dist');
 const DATA = path.join(ROOT, 'data');
 
 const prices = JSON.parse(fs.readFileSync(path.join(DATA, 'prices.json'), 'utf8'));
+// gallery.json is { items: [...] }, not a bare array: Pages CMS needs a root key for a list field.
 const gallery = JSON.parse(fs.readFileSync(path.join(DATA, 'gallery.json'), 'utf8')).items;
 
 let html = fs.readFileSync(path.join(SRC, 'index.html'), 'utf8');

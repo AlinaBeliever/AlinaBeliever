@@ -2,12 +2,12 @@
 
 ## Як влаштовано
 - `src/` — файли сайту (`index.html`, `tailwind.css`, фото, фавіконки).
-- `data/prices.json`, `data/gallery.json` — ціни й портфоліо. Власниця змінює їх лише через Claude Code.
+- `data/prices.json`, `data/gallery.json` — ціни й портфоліо. Їх редагують в адмінці Pages CMS (app.pagescms.org, налаштування в `.pages.yml`) або через Claude Code.
 - `build.js` підставляє ціни й галерею в `src/index.html` і пише результат у `dist/`.
 - Публікація: push у гілку `main` на GitHub → Netlify сам запускає `node build.js` і публікує `dist/` (див. `netlify.toml`).
 
 ## Перед роботою
-Виконай `git pull`, щоб мати останню версію з GitHub.
+Виконай `git pull`: збереження в Pages CMS комітяться прямо на GitHub.
 
 ## Tailwind CSS
 - Після будь-яких змін у HTML-класах перезбирай tailwind.css командою
@@ -19,6 +19,7 @@
   перекривали власні стилі. Не переносити вище.
 
 ## Галерея й ціни
+- Якщо змінюєш структуру `data/*.json` (нові поля, пакети), онови й `.pages.yml`, інакше адмінка їх не покаже.
 - Блок портфоліо в `src/index.html` між `<!--BUILD:GALLERY_ITEMS_START-->` і `_END` перезаписується
   з `data/gallery.json` під час збірки. Роботи додавати/міняти в `data/gallery.json`, не в HTML.
 - Скріншоти для галереї стискати до JPEG шириною 1600px і класти в `src/images/gallery/opt/`:
