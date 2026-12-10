@@ -220,7 +220,7 @@ function copyRecursive(srcDir, destDir) {
 
 fs.mkdirSync(DIST, { recursive: true });
 
-// copy every file from src/ as-is (images, CSS, robots.txt, sitemap.xml, CNAME, etc.)
+// copy every file from src/ as-is (images, CSS, robots.txt, sitemap.xml, etc.)
 copyRecursive(SRC, DIST);
 
 // overwrite index.html with the merged version
